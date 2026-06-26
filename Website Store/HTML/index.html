@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WashiStore</title>
+  <meta name="description" content="WashiStore" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  <link rel="stylesheet" href="/CSS/style.css" />
+</head>
+
+<body>
+  <!--Navbar-->
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <div class="logo" aria-hidden="true">
+          <img src="/ASSET/LOGO.png" alt="" />
+        </div>
+        <span>WashiStore</span>
+      </a>
+      <nav class="menu" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="Kategori.html">Item Game</a>
+        <a href="topup.html">Top Up</a>
+        <a href="joki.html">Joki Game</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <div class="auth-links">
+        <a href="login.html" class="auth-item">
+          <i class="bi bi-box-arrow-in-right"></i>
+          <span>Masuk</span>
+        </a>
+        <a href="register.html" class="auth-item">
+          <i class="bi bi-person-plus"></i>
+          <span>Daftar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!--Hero-->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="card">
+          <span class="pill">Jual Beli Produk Digital</span>
+          <h1 class="title">
+            Toko Produk Digital
+            <span style="color: var(--accent)">WashiStore</span>
+          </h1>
+          <p class="subtitle">
+            WashiStore adalah toko jual beli produk digitak. Proses cepat 1-3
+            Detik. Open 24 jam. Payment terlengkap. Jika ada kendala silahkan
+            klik logo CS pada kanan bawah di website ini.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <a class="btn" href="#produk">Lihat Produk</a>
+            <a class="btn alt" href="#harga">Cek Paket</a>
+          </div>
+        </div>
+        <figure class="card hero-figure" aria-label="Logo & Ilustrasi">
+          <div class="frame">
+            <img alt="Mockup aplikasi WashiStore Tech" src="/ASSET/LOGO.png" />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!--Iklan-->
+    <section class="iklan container mb-5">
+      <div class="iklan-card">
+        <img src="/ASSET/promo.jpeg" alt="Iklan Promo" />
+      </div>
+    </section>
+
+    <!--About-->
+    <section id="tentang" class="about container mb-5">
+      <div class="card">
+        <h2 class="section-title">
+          <i class="bi bi-stars" style="color: var(--primary)"></i> Tentang
+          Kami <i class="bi bi-stars" style="color: var(--primary)"></i>
+        </h2>
+
+        <div class="deco-line"></div>
+
+        <p>
+          Washi Digital Store adalah platform jual beli produk digital yang
+          menyediakan berbagai kebutuhan Anda secara cepat, mudah, dan aman.
+          Kami menawarkan beragam produk digital seperti e-book, software,
+          lisensi, template, desain grafis, musik, hingga kursus online.
+          Dengan sistem pembayaran yang praktis dan proses pengiriman
+          otomatis, Washi Digital Store hadir untuk memberikan pengalaman
+          belanja yang nyaman dan efisien. Kepuasan dan keamanan pelanggan
+          menjadi prioritas utama kami.
+        </p>
+      </div>
+    </section>
+
+    <!--Produk dan jasa-->
+    <section id="produk" class="services container">
+      <h2 class="section-title my-3">Produk & Jasa</h2>
+      <div class="grid">
+        <article class="cardp">
+          <div class="card-media">
+            <img src="/ASSET/DL.png" alt="Produk 1" width="120%" />
+          </div>
+          <div class="card-body">
+            <h3 id="produk1-nama">Item Game</h3>
+            <p class="price">Rp 2.000 - Rp 200.000</p>
+            <p>
+              Tempat Jual Beli item game growtopia, roblox, dan lain lain.
+            </p>
+            <button class="btn beli">Lihat Kategori</button>
+          </div>
+        </article>
+        <article class="cardp">
+          <div class="card-media">
+            <img src="/ASSET/Diamond.png" alt="Produk 3" />
+          </div>
+          <div class="card-body">
+            <h3 id="produk3-nama">Top Up</h3>
+            <p class="price">Rp 5.000 - 500.000</p>
+            <p>Tempat Top Up termurah, terpercaya dan tercepat.</p>
+            <button class="btn beli">Lihat Kategori</button>
+          </div>
+        </article>
+        <article class="cardp">
+          <div class="card-media">
+            <img src="/ASSET/rank.png" alt="Produk 3" />
+          </div>
+          <div class="card-body">
+            <h3 id="produk3-nama">Joki Game</h3>
+            <p class="price">Rp 10.000 - 1.000.000</p>
+            <p>Joki game termurah, terpercaya dan tercepat.</p>
+            <button class="btn beli">Lihat Kategori</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!--Tabel Harga-->
+    <section id="harga" class="container">
+      <h2 class="section-title my-3">Paket & Harga</h2>
+      <div class="table-wrap">
+        <div class="card">
+          <table aria-describedby="desc-harga">
+            <thead>
+              <tr>
+                <th>Paket</th>
+                <th>Fitur</th>
+                <th>Durasi</th>
+                <th>Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Honor</td>
+                <td>Joki Mitik to Honor</td>
+                <td>3 hari</td>
+                <td>Rp400.000</td>
+              </tr>
+              <tr>
+                <td>Glory</td>
+                <td>Joki Mitik to Glory</td>
+                <td>7 hari</td>
+                <td>Rp950.000</td>
+              </tr>
+              <tr>
+                <td>Immortal</td>
+                <td>Joki Mitik to Immortal</td>
+                <td>14 hari</td>
+                <td>Rp2.000.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!--Kontak-->
+    <section id="kontak" class="container">
+      <div class="card1" style="padding: 24px">
+        <h2 class="section-title">Kontak</h2>
+        <p>Ingin konsultasi? Isi formulir berikut.</p>
+        <form action="#" method="post">
+          <div>
+            <label for="nama">Nama</label>
+            <input id="nama" name="nama" type="text" required placeholder="Nama lengkap" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="nama@email.com" />
+          </div>
+          <div>
+            <label for="layanan">Layanan</label>
+            <select id="layanan" name="layanan">
+              <option value="website">Top Up</option>
+              <option value="aplikasi">Item Game</option>
+              <option value="cloud">Joki Game</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </div>
+          <div>
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Ceritakan kebutuhanmu..."></textarea>
+          </div>
+          <div>
+            <button class="btn" type="submit">Kirim</button>
+            <button class="btn" type="reset" style="background: var(--danger)">
+              Reset
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!--Footer-->
+  <footer>
+    <div class="container footer-grid">
+      <small>&copy; <span>WashiStore</span><img src="/ASSET/LOGO.png" width="11%" alt="" /></small>
+      <div class="social" aria-label="Tautan media sosial">
+        <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://wa.me/qr/IGB64OAULUTWC1" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="mailto:ahmadtsani26@gmail.com">Email</a>
+        <a href="#top">Naik ke Atas</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/JS/main.js"></script><!--  -->
+</body>
+
+</html>

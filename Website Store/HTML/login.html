@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masuk - WashiStore</title>
+    <meta name="description" content="Masuk ke akun WashiStore Anda" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/CSS/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <div class="container nav">
+        <a href="index.html" class="brand">
+          <div class="logo" aria-hidden="true">
+            <img src="/ASSET/LOGO.png" alt="" />
+          </div>
+          <span>WashiStore</span>
+        </a>
+        <nav class="menu" aria-label="Navigasi utama">
+          <a href="index.html#tentang">Tentang</a>
+          <a href="Kategori.html">Item Game</a>
+          <a href="topup.html">Top Up</a>
+          <a href="joki.html">Joki Game</a>
+          <a href="index.html#kontak">Kontak</a>
+        </nav>
+        <div class="auth-links">
+          <a href="login.html" class="auth-item">
+            <i class="bi bi-box-arrow-in-right"></i>
+            <span>Masuk</span>
+          </a>
+          <a href="register.html" class="auth-item">
+            <i class="bi bi-person-plus"></i>
+            <span>Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="auth-section">
+        <div class="auth-card">
+          <div class="auth-header">
+            <h2>Selamat Datang</h2>
+            <p>Silakan masuk ke akun WashiStore Anda</p>
+          </div>
+          <form class="auth-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="username"><i class="bi bi-person"></i> Email atau Username</label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  placeholder="Masukkan email atau username"
+                  required
+                />
+                <i class="bi bi-envelope-at"></i>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="password"><i class="bi bi-lock"></i> Kata Sandi</label>
+              <div class="input-wrapper">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Masukkan kata sandi Anda"
+                  required
+                />
+                <i class="bi bi-key"></i>
+              </div>
+            </div>
+
+            <div class="form-options">
+              <label class="remember-me">
+                <input type="checkbox" name="remember" />
+                <span>Ingat Saya</span>
+              </label>
+              <a href="#" class="forgot-password">Lupa Sandi?</a>
+            </div>
+
+            <button type="submit" class="btn auth-btn">Masuk</button>
+
+            <div class="auth-footer">
+              <p>Belum punya akun? <a href="register.html">Daftar Sekarang</a></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-grid">
+        <small>
+          &copy; <span>WashiStore</span>
+          <img src="/ASSET/LOGO.png" width="11%" alt="" />
+        </small>
+        <div class="social">
+          <a href="https://instagram.com/">Instagram</a>
+          <a href="https://wa.me/qr/IGB64OAULUTWC1">WhatsApp</a>
+          <a href="mailto:ahmadtsani26@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+    <script src="/JS/main.js"></script>
+  </body>
+</html>
